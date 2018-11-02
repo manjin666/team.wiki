@@ -2,6 +2,7 @@
 学号：201606120095\
 github账号：codeforsome\
 个人特长：样样精通\
+团队角色：项目经理\
 个人照片：\
 ![](https://github.com/codeforsome/imgs/blob/master/img/webwxgetmsgimg6.jpg)
 
@@ -10,6 +11,7 @@ github账号：codeforsome\
 姓名：邱梓扬\
 学号：201606120054\
 github账号：sheep5250\
+团队角色：开发人员\
 个人特长：无\
 个人照片：\
 ![](https://github.com/codeforsome/imgs/blob/master/img/webwxgetmsgimg1.jpg)
@@ -20,6 +22,7 @@ github账号：sheep5250\
 姓名：郑达\
 学号：201606120068\
 github账号：201606120068\
+团队角色：测试师\
 个人特长：\
 个人照片：\
 ![](https://github.com/codeforsome/imgs/blob/master/img/webwxgetmsgimg5.jpg)
@@ -30,6 +33,7 @@ github账号：201606120068\
 姓名：谢斌揆\
 学号：201606120093\
 github账号：xbk6\
+团队角色：UI设计\
 个人特长：善于界面设计\
 个人照片：\
 ![](https://github.com/codeforsome/imgs/blob/master/img/webwxgetmsgimg2.jpg)
@@ -40,7 +44,8 @@ github账号：xbk6\
 姓名：赖昱升\
 学号：201606120083\
 github账号：llllll1\
-个人特长：\
+团队角色：产品经理\
+个人特长：需求分析，客户交流\
 个人照片：\
 ![](https://github.com/codeforsome/imgs/blob/master/img/webwxgetmsgimg3.jpg)
 
@@ -50,6 +55,7 @@ github账号：llllll1\
 姓名：李彬\
 学号：201606120084\
 github账号：\
+团队角色：开发人员\
 个人特长：\
 个人照片：\
 ![](https://github.com/codeforsome/imgs/blob/master/img/webwxgetmsgimg4.jpg)
