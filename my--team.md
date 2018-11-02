@@ -1,3 +1,4 @@
+我们的团队名：新用户满减\
 姓名：黄曼金\
 学号：201606120095\
 github账号：[https://github.com/codeforsome ](https://github.com/codeforsome ) \
