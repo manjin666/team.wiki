@@ -2,7 +2,7 @@
 姓名：黄曼金\
 学号：201606120095\
 github账号：[https://github.com/codeforsome ](https://github.com/codeforsome ) \
-个人特长：样样精通\
+个人特长：管理和布局，实现业务代码\
 团队角色：项目经理\
 个人照片：\
 ![](https://github.com/codeforsome/imgs/blob/master/img/webwxgetmsgimg6.jpg)
